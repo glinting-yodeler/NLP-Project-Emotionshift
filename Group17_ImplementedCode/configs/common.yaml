@@ -1,0 +1,32 @@
+project: EmotionShift
+model_name: roberta-base
+model_revision: main
+labels: [anger, disgust, fear, joy, neutral, sadness, surprise]
+max_turns: 9
+max_turn_tokens: 48
+max_packed_tokens: 512
+max_speakers: 16
+speaker_dim: 32
+gru_hidden: 256
+dropout: 0.1
+encoder_lr: 2.0e-5
+head_lr: 1.0e-4
+weight_decay: 0.01
+warmup_ratio: 0.1
+max_epochs: 5
+early_stopping_patience: 2
+gradient_clip: 1.0
+effective_batch_size: 16
+micro_batch_sizes:
+  A: 16
+  B: 8
+  C: 2
+seeds: [42, 43, 44]
+first_seed_only: true
+loss: unweighted
+runtime_budget_hours: 11.0
+min_start_minutes: 35
+num_workers: 2
+gradient_checkpointing: true
+mixed_precision: auto
+

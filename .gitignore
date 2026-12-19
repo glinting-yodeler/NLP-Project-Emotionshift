@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+*.log
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+data/raw/
+results/
+runs/
