@@ -1,4 +1,4 @@
-# EmotionShift — CS 5316 Group 17
+# EmotionShift CS 5316 Group 17
 
 This repository contains the implementation for our text-only emotion recognition project on MELD. The code is in [Group17_ImplementedCode](Group17_ImplementedCode/).
 
